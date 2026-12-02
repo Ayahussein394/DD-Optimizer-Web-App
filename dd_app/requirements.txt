@@ -1,0 +1,9 @@
+streamlit>=1.50
+plotly>=5.22
+pandas>=2.0
+numpy>=1.26
+scikit-learn==1.6.1   # same version as the research notebook (Colab) -> identical model results
+scipy>=1.11
+openpyxl>=3.1
+xgboost>=2.0   # optional: the ML Laboratory adds XGBoost to the comparison when installed
+fpdf2>=2.7       # PDF management report
